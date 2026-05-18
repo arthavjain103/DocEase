@@ -2,9 +2,6 @@
 
  **DocEase** is your go-to solution for seamless document handling — convert PDFs, Word docs, and images effortlessly, and edit PDFs with advanced split, merge, and security features. All wrapped in a beautiful, responsive interface built using Tailwind CSS, Bootstrap, and GSAP animations.
 
-**Now with enhanced security, proper logging, and Python 3.10+ support!** 
-
----
 
 ## 🌟 Features
 
