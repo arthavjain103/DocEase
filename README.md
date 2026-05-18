@@ -211,7 +211,7 @@ DocEase/
 
 ---
 
-## 🔒 Security Features
+##  Security Features
 
 ### CSRF Protection
 
@@ -245,7 +245,7 @@ All forms are protected with CSRF tokens via Flask-WTF:
 
 ---
 
-## 📊 Logging & Monitoring
+##  Logging & Monitoring
 
 The application includes comprehensive logging:
 
