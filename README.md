@@ -44,7 +44,7 @@
 - **Secure Sessions:** HTTPONLY and SameSite cookie protection
 - **Path Validation:** Protection against directory traversal attacks
 
-### ⚡ Fast & Reliable
+## Fast & Reliable
 
 - Optimized for quick processing
 - Automatic temporary file cleanup
