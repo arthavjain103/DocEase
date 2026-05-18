@@ -4,8 +4,6 @@
 
 **Now with enhanced security, proper logging, and Python 3.10+ support!** 
 
----
-
 ## 🌟 Features
 
 ### 🔄 All-in-One File Converter
