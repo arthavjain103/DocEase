@@ -267,14 +267,6 @@ The application automatically cleans up temporary files:
 ---
 
 
-
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-
-
 ## Credits
 
 - **GSAP** - Smooth animations library
